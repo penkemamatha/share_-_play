@@ -1,0 +1,6 @@
+{
+  "name": "SHARE & PLAY",
+  "description": "Smart File Sharing with Multiplayer Gaming — Share Files. Play Games. Stay Connected.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
